@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "droid-mcp"
+version = "0.1.0"
+description = "Android Dev Agent Toolkit: CLI and MCP helpers for AI coding agents working on Android projects."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "droid-mcp contributors" }
+]
+keywords = ["android", "mcp", "ai", "codex", "claude", "cursor", "gradle", "adb", "logcat"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Build Tools",
+  "Topic :: Software Development :: Debuggers",
+]
+
+[project.urls]
+Homepage = "https://github.com/iskshadow195563/droid-mcp"
+Issues = "https://github.com/iskshadow195563/droid-mcp/issues"
+
+[project.scripts]
+android-agent = "droid_mcp.cli:main"
+droid-mcp = "droid_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

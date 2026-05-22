@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+  <title id="title">droid-mcp terminal demo</title>
+  <desc id="desc">A terminal-style preview showing android-agent doctor, context, and explain commands.</desc>
+  <rect width="960" height="500" fill="#101418"/>
+  <rect x="32" y="32" width="896" height="436" rx="12" fill="#182027" stroke="#34424f"/>
+  <circle cx="62" cy="58" r="7" fill="#ff5f57"/>
+  <circle cx="84" cy="58" r="7" fill="#ffbd2e"/>
+  <circle cx="106" cy="58" r="7" fill="#28c840"/>
+  <text x="132" y="64" fill="#9fb0c0" font-family="Consolas, Menlo, monospace" font-size="16">droid-mcp</text>
+  <text x="60" y="112" fill="#77dd77" font-family="Consolas, Menlo, monospace" font-size="18">$ android-agent doctor</text>
+  <text x="60" y="146" fill="#d8e0e8" font-family="Consolas, Menlo, monospace" font-size="17">[OK] Android project: detected 2 Android modules</text>
+  <text x="60" y="174" fill="#d8e0e8" font-family="Consolas, Menlo, monospace" font-size="17">[OK] Gradle: ./gradlew; Gradle 8.10</text>
+  <text x="60" y="202" fill="#d8e0e8" font-family="Consolas, Menlo, monospace" font-size="17">[OK] adb: Android Debug Bridge version 1.0.41</text>
+  <text x="60" y="250" fill="#77dd77" font-family="Consolas, Menlo, monospace" font-size="18">$ android-agent context --max-depth 2</text>
+  <text x="60" y="284" fill="#d8e0e8" font-family="Consolas, Menlo, monospace" font-size="17">Modules: :app, :core</text>
+  <text x="60" y="312" fill="#d8e0e8" font-family="Consolas, Menlo, monospace" font-size="17">Application IDs: com.example.app</text>
+  <text x="60" y="340" fill="#d8e0e8" font-family="Consolas, Menlo, monospace" font-size="17">Sources: src/main/kotlin, src/test, src/androidTest</text>
+  <text x="60" y="388" fill="#77dd77" font-family="Consolas, Menlo, monospace" font-size="18">$ android-agent explain --file build-error.txt</text>
+  <text x="60" y="422" fill="#d8e0e8" font-family="Consolas, Menlo, monospace" font-size="17">Missing namespace: add namespace = "com.example.app"</text>
+</svg>
