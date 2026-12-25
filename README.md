@@ -397,4 +397,4 @@ git diff --check
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.1 (MIT + No Capture; source-available, not OSI open source). See [LICENSE](LICENSE).
